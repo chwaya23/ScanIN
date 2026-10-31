@@ -36,5 +36,5 @@ Not runnable yet. Instructions will go here once the Docker skeleton is done.
 
 ## More
 
-- [Design decisions](docs/decisions.md)
-- [Problems and fixes](docs/problems.md)
+- [Design decisions](docs/Decisions.md)
+- [Problems and fixes](docs/Problems.md)
